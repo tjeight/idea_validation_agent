@@ -1,0 +1,14 @@
+[project]
+name = "idea-validation-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipython>=9.9.0",
+    "langchain>=1.2.7",
+    "langgraph>=1.0.7",
+    "openai>=2.16.0",
+    "ty>=0.0.14",
+]
